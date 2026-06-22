@@ -1,0 +1,644 @@
+[
+  {
+    "id": "bmw-530i",
+    "name": "530i M Sport",
+    "brand": "BMW",
+    "category": "luxury",
+    "pricePerDay": 120,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "features": [
+      "Leather seats",
+      "Navigation",
+      "Parking sensors"
+    ],
+    "mileageKm": 48200,
+    "quantity": 3,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2026-06-22",
+    "registrationExpires": "2027-06-22",
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-22T00:28:08.390Z",
+    "lastServiceKm": 45000,
+    "serviceIntervalKm": 15000,
+    "images": [
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80",
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&q=80",
+      "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "id": "mercedes-gle",
+    "name": "GLE 450",
+    "brand": "Mercedes-Benz",
+    "category": "suv",
+    "pricePerDay": 145,
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Hybrid",
+    "features": [
+      "Panoramic roof",
+      "4MATIC",
+      "Premium sound"
+    ],
+    "mileageKm": 31500,
+    "quantity": 2,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2024-07-10",
+    "registrationExpires": "2026-07-10",
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-21T23:57:50.530Z",
+    "lastServiceKm": 30000,
+    "serviceIntervalKm": 15000,
+    "images": [
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80",
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80&sat=-20",
+      "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "id": "audi-a4",
+    "name": "A4 Premium",
+    "brand": "Audi",
+    "category": "luxury",
+    "pricePerDay": 95,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "features": [
+      "Virtual cockpit",
+      "LED lights",
+      "Cruise control"
+    ],
+    "mileageKm": 52800,
+    "quantity": 40,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2024-06-01",
+    "registrationExpires": "2026-06-01",
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-21T23:57:50.530Z",
+    "lastServiceKm": 45000,
+    "serviceIntervalKm": 15000,
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+      "https://images.unsplash.com/photo-1603584173870-7f23fdae1c82?w=800&q=80",
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "id": "toyota-corolla",
+    "name": "Corolla Hybrid",
+    "brand": "Toyota",
+    "category": "economy",
+    "pricePerDay": 45,
+    "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Hybrid",
+    "features": [
+      "Fuel efficient",
+      "Bluetooth",
+      "Backup camera"
+    ],
+    "mileageKm": 29800,
+    "lastServiceKm": 15000,
+    "serviceIntervalKm": 15000,
+    "quantity": 8,
+    "maintenanceQuantity": 0,
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-22T00:28:41.673Z",
+    "registrationDate": "2025-06-26",
+    "registrationExpires": "2026-06-26",
+    "images": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80",
+      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "id": "porsche-911",
+    "name": "911 Carrera",
+    "brand": "Porsche",
+    "category": "sports",
+    "pricePerDay": 280,
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+    "seats": 2,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "features": [
+      "Sport exhaust",
+      "PDK",
+      "Premium interior"
+    ],
+    "mileageKm": 18900,
+    "quantity": 1,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2025-01-20",
+    "registrationExpires": "2027-01-20",
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-21T23:57:50.530Z",
+    "lastServiceKm": 15000,
+    "serviceIntervalKm": 15000,
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+      "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=800&q=80",
+      "https://images.unsplash.com/photo-1614200187526-dc4b9fbf0a08?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "id": "range-rover",
+    "name": "Range Rover Sport",
+    "brand": "Land Rover",
+    "category": "suv",
+    "pricePerDay": 175,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "features": [
+      "Terrain response",
+      "Heated seats",
+      "Air suspension"
+    ],
+    "mileageKm": 67300,
+    "lastServiceKm": 50000,
+    "serviceIntervalKm": 15000,
+    "quantity": 2,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2023-05-12",
+    "registrationExpires": "2025-05-12",
+    "status": "available",
+    "createdAt": "2026-06-21T23:57:50.530Z",
+    "updatedAt": "2026-06-21T23:57:50.530Z",
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=80",
+      "https://images.unsplash.com/photo-1609521263047-f8f205293bb2?w=800&q=80"
+    ],
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "name": "Golf 8.5",
+    "brand": "Volkswagen",
+    "category": "economy",
+    "pricePerDay": 50,
+    "image": "/uploads/cars/d54da83d-30a7-4023-957d-8d1ef03e054d.jpg",
+    "images": [
+      "/uploads/cars/d54da83d-30a7-4023-957d-8d1ef03e054d.jpg",
+      "/uploads/cars/5a370f9f-286d-44ee-b616-4b7f839e8434.jpg"
+    ],
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "features": [],
+    "mileageKm": 25000,
+    "quantity": 40,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2026-01-01",
+    "registrationExpires": "2027-01-01",
+    "status": "available",
+    "id": "volkswagen-golf-8-5",
+    "createdAt": "2026-06-22T11:14:38.510Z",
+    "updatedAt": "2026-06-22T11:14:38.510Z",
+    "lastServiceKm": 15000,
+    "serviceIntervalKm": 15000,
+    "unitDetails": [
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      },
+      {
+        "serialNumber": "",
+        "licensePlate": ""
+      }
+    ]
+  },
+  {
+    "name": "Golf 8.5",
+    "brand": "Volkswagen",
+    "category": "economy",
+    "pricePerDay": 45,
+    "image": "/uploads/cars/8cfc064e-da54-4a3f-9cc9-390e1234d857.jpg",
+    "images": [
+      "/uploads/cars/8cfc064e-da54-4a3f-9cc9-390e1234d857.jpg",
+      "/uploads/cars/49674b4b-9e22-4600-9774-ddd12cafeab2.jpg"
+    ],
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "features": [],
+    "mileageKm": 34500,
+    "quantity": 1,
+    "maintenanceQuantity": 0,
+    "registrationDate": "2026-01-05",
+    "registrationExpires": "2027-01-05",
+    "unitDetails": [
+      {
+        "serialNumber": "WBA1234556787",
+        "licensePlate": "01-440-yr"
+      }
+    ],
+    "status": "available",
+    "id": "volkswagen-golf-8-5-1",
+    "createdAt": "2026-06-22T11:44:19.838Z",
+    "updatedAt": "2026-06-22T11:44:19.838Z",
+    "lastServiceKm": 30000,
+    "serviceIntervalKm": 15000
+  }
+]

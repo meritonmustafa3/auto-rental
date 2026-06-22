@@ -1,0 +1,32 @@
+[
+  {
+    "carId": "bmw-530i",
+    "carName": "BMW 530i M Sport",
+    "customerName": "Meriton Mustafa",
+    "customerEmail": "meriton@gmail.com",
+    "customerPhone": "+38345316126",
+    "pickupDate": "2026-06-24T07:00:00.000Z",
+    "returnDate": "2026-06-25T16:00:00.000Z",
+    "totalPrice": 240,
+    "id": "0abeed53-66ca-4e55-81dc-51e0728b97fc",
+    "status": "pending",
+    "createdAt": "2026-06-22T00:04:43.050Z",
+    "updatedAt": "2026-06-22T00:04:43.050Z",
+    "driverLicenseUrl": null
+  },
+  {
+    "carId": "bmw-530i",
+    "carName": "BMW 530i M Sport",
+    "customerName": "Bujar Mustafa",
+    "customerEmail": "bujar@gmail.com",
+    "customerPhone": "+38344700903",
+    "pickupDate": "2026-06-22T07:00:00.000Z",
+    "returnDate": "2026-06-23T07:00:00.000Z",
+    "totalPrice": 120,
+    "driverLicenseUrl": "/uploads/licenses/80926b1b-e4ad-4cae-b07e-d21fe74e450e.jpg",
+    "id": "15952071-e526-431f-9790-46b7c9532665",
+    "status": "pending",
+    "createdAt": "2026-06-22T11:20:47.275Z",
+    "updatedAt": "2026-06-22T11:20:47.275Z"
+  }
+]

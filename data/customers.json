@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Meriton Mustafa",
+    "email": "meriton@gmail.com",
+    "phone": "+38345316126",
+    "notes": "Meritoni osht bos",
+    "id": "e345a648-3748-4f72-b73b-62ba6b2c9934",
+    "createdAt": "2026-06-22T00:02:37.488Z",
+    "updatedAt": "2026-06-22T00:02:37.488Z"
+  },
+  {
+    "name": "Valdrin Mustafa",
+    "email": "valdrin@gmail.com",
+    "phone": "+38349111602",
+    "notes": "Drini",
+    "id": "129ac48e-23d3-4de8-ba69-b229999bfb2e",
+    "createdAt": "2026-06-22T00:03:31.606Z",
+    "updatedAt": "2026-06-22T00:03:31.606Z"
+  },
+  {
+    "name": "Bujar Mustafa",
+    "email": "buajr@gmail.com",
+    "phone": "+38344700903",
+    "notes": "",
+    "id": "8c230213-cd1d-44b8-9d36-40e335e1c36c",
+    "createdAt": "2026-06-22T00:17:34.615Z",
+    "updatedAt": "2026-06-22T00:17:34.615Z"
+  }
+]
