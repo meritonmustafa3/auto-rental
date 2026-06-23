@@ -1,4 +1,4 @@
-import type { Car, CarUnitDetails } from "./types";
+import type { CarUnitDetails } from "./types";
 
 export function emptyCarUnit(): CarUnitDetails {
   return { serialNumber: "", licensePlate: "" };

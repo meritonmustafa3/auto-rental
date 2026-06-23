@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { formatRentalDateTime } from "@/lib/datetime";
+import { resolveLicenseHref } from "@/lib/file-upload-urls";
 import type { Booking, BookingStatus } from "@/lib/types";
 import { PanelCard, buttonPrimary, statusBadge } from "./AdminUi";
 
@@ -88,7 +89,7 @@ export function BookingsPanel({
                   </p>
                   {booking.driverLicenseUrl && (
                     <a
-                      href={booking.driverLicenseUrl}
+                      href={resolveLicenseHref(booking.driverLicenseUrl)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="mt-2 inline-flex items-center gap-1.5 text-sm text-accent transition hover:underline"

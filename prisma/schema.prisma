@@ -1,0 +1,83 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Car {
+  id                  String     @id
+  name                String
+  brand               String
+  category            String
+  pricePerDay         Float
+  image               String
+  images              Json       @default("[]")
+  seats               Int
+  transmission        String
+  fuel                String
+  features            Json       @default("[]")
+  mileageKm           Int
+  lastServiceKm       Int        @default(0)
+  serviceIntervalKm   Int        @default(10000)
+  registrationDate    String?
+  registrationExpires String?
+  unitDetails         Json       @default("[]")
+  quantity            Int        @default(1)
+  maintenanceQuantity Int        @default(0)
+  status              String     @default("available")
+  createdAt           DateTime
+  updatedAt           DateTime
+  contracts           Contract[]
+  bookings            Booking[]
+}
+
+model Customer {
+  id        String     @id @default(uuid())
+  name      String
+  email     String     @unique
+  phone     String
+  notes     String     @default("")
+  createdAt DateTime
+  updatedAt DateTime
+  contracts Contract[]
+}
+
+model Contract {
+  id           String   @id @default(uuid())
+  customerId   String
+  customerName String
+  carId        String
+  carName      String
+  pickupDate   String
+  returnDate   String
+  totalPrice   Float
+  status       String
+  notes        String   @default("")
+  kmAtPickup   Int?
+  kmDriven     Int?
+  kmAtReturn   Int?
+  createdAt    DateTime
+  updatedAt    DateTime
+  customer     Customer @relation(fields: [customerId], references: [id])
+  car          Car      @relation(fields: [carId], references: [id])
+}
+
+model Booking {
+  id               String   @id @default(uuid())
+  carId            String
+  carName          String
+  customerName     String
+  customerEmail    String
+  customerPhone    String
+  pickupDate       String
+  returnDate       String
+  totalPrice       Float
+  status           String   @default("pending")
+  driverLicenseUrl String?
+  createdAt        DateTime
+  updatedAt        DateTime
+  car              Car      @relation(fields: [carId], references: [id])
+}

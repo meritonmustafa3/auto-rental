@@ -31,8 +31,8 @@ export async function getContractPrintData(id: string): Promise<ContractPrintDat
 
   return {
     contract,
-    customer,
-    car,
+    customer: customer ?? null,
+    car: car ?? null,
     rentalDays,
     pricePerDay,
     contractRef: contract.id.slice(0, 8).toUpperCase(),

@@ -1,8 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getBookingById, updateBookingStatus } from "@/lib/db";
 import { isAdminAuthenticated } from "@/lib/auth";
-import { upsertCustomerByEmail } from "@/lib/customers-db";
-import { createContract } from "@/lib/contracts-db";
+import { acceptBooking, getBookingById, rejectBooking } from "@/lib/db";
 import type { BookingStatus } from "@/lib/types";
 
 export async function PATCH(
@@ -29,38 +27,20 @@ export async function PATCH(
       return NextResponse.json({ error: "Booking not found" }, { status: 404 });
     }
 
-    const booking = await updateBookingStatus(id, status);
-    if (!booking) {
-      return NextResponse.json({ error: "Booking not found" }, { status: 404 });
+    if (status === "accepted") {
+      try {
+        const booking = await acceptBooking(id);
+        return NextResponse.json(booking);
+      } catch (error) {
+        const message = error instanceof Error ? error.message : "Could not accept booking";
+        const code = message.includes("not found") ? 404 : 409;
+        return NextResponse.json({ error: message }, { status: code });
+      }
     }
 
-    if (status === "accepted") {
-      const customer = await upsertCustomerByEmail({
-        name: booking.customerName,
-        email: booking.customerEmail,
-        phone: booking.customerPhone,
-      });
-
-      try {
-        await createContract({
-          customerId: customer.id,
-          carId: booking.carId,
-          pickupDate: booking.pickupDate,
-          returnDate: booking.returnDate,
-          totalPrice: booking.totalPrice,
-          notes: [
-            `Created from website booking ${booking.id}`,
-            booking.driverLicenseUrl
-              ? `Driver license: ${booking.driverLicenseUrl}`
-              : null,
-          ]
-            .filter(Boolean)
-            .join(". "),
-        });
-      } catch (error) {
-        const message = error instanceof Error ? error.message : "Could not create contract";
-        return NextResponse.json({ error: message, booking }, { status: 409 });
-      }
+    const booking = await rejectBooking(id);
+    if (!booking) {
+      return NextResponse.json({ error: "Booking not found" }, { status: 404 });
     }
 
     return NextResponse.json(booking);

@@ -1,66 +1,67 @@
 import type { Customer } from "./types";
-import { nowIso, readJsonFile, writeJsonFile } from "./storage";
-
-const CUSTOMERS_FILE = "customers.json";
-
-async function readCustomers(): Promise<Customer[]> {
-  return readJsonFile(CUSTOMERS_FILE, []);
-}
-
-async function writeCustomers(customers: Customer[]): Promise<void> {
-  await writeJsonFile(CUSTOMERS_FILE, customers);
-}
+import { prisma } from "./prisma";
+import { mapCustomer } from "./prisma-mappers";
 
 export async function getAllCustomers(): Promise<Customer[]> {
-  const customers = await readCustomers();
-  return customers.sort((a, b) => a.name.localeCompare(b.name));
+  const records = await prisma.customer.findMany({ orderBy: { name: "asc" } });
+  return records.map(mapCustomer);
 }
 
 export async function getCustomerById(id: string): Promise<Customer | undefined> {
-  const customers = await readCustomers();
-  return customers.find((c) => c.id === id);
+  const record = await prisma.customer.findUnique({ where: { id } });
+  return record ? mapCustomer(record) : undefined;
 }
 
 export async function findCustomerByEmail(email: string): Promise<Customer | undefined> {
-  const customers = await readCustomers();
-  return customers.find((c) => c.email.toLowerCase() === email.toLowerCase());
+  const record = await prisma.customer.findUnique({
+    where: { email: email.toLowerCase() },
+  });
+  return record ? mapCustomer(record) : undefined;
 }
 
 export async function createCustomer(
   input: Omit<Customer, "id" | "createdAt" | "updatedAt">
 ): Promise<Customer> {
-  const customers = await readCustomers();
-  const now = nowIso();
-  const customer: Customer = {
-    ...input,
-    id: crypto.randomUUID(),
-    createdAt: now,
-    updatedAt: now,
-  };
-  customers.push(customer);
-  await writeCustomers(customers);
-  return customer;
+  const now = new Date();
+  const record = await prisma.customer.create({
+    data: {
+      name: input.name,
+      email: input.email.toLowerCase(),
+      phone: input.phone,
+      notes: input.notes,
+      createdAt: now,
+      updatedAt: now,
+    },
+  });
+  return mapCustomer(record);
 }
 
 export async function updateCustomer(
   id: string,
   updates: Partial<Omit<Customer, "id" | "createdAt">>
 ): Promise<Customer | null> {
-  const customers = await readCustomers();
-  const index = customers.findIndex((c) => c.id === id);
-  if (index === -1) return null;
-
-  customers[index] = { ...customers[index], ...updates, updatedAt: nowIso() };
-  await writeCustomers(customers);
-  return customers[index];
+  try {
+    const record = await prisma.customer.update({
+      where: { id },
+      data: {
+        ...updates,
+        email: updates.email?.toLowerCase(),
+        updatedAt: new Date(),
+      },
+    });
+    return mapCustomer(record);
+  } catch {
+    return null;
+  }
 }
 
 export async function deleteCustomer(id: string): Promise<boolean> {
-  const customers = await readCustomers();
-  const next = customers.filter((c) => c.id !== id);
-  if (next.length === customers.length) return false;
-  await writeCustomers(next);
-  return true;
+  try {
+    await prisma.customer.delete({ where: { id } });
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export async function upsertCustomerByEmail(input: {
@@ -68,14 +69,23 @@ export async function upsertCustomerByEmail(input: {
   email: string;
   phone: string;
 }): Promise<Customer> {
-  const existing = await findCustomerByEmail(input.email);
-  if (existing) {
-    return (
-      (await updateCustomer(existing.id, {
-        name: input.name,
-        phone: input.phone,
-      })) ?? existing
-    );
-  }
-  return createCustomer({ ...input, notes: "" });
+  const email = input.email.toLowerCase();
+  const now = new Date();
+  const record = await prisma.customer.upsert({
+    where: { email },
+    create: {
+      name: input.name,
+      email,
+      phone: input.phone,
+      notes: "",
+      createdAt: now,
+      updatedAt: now,
+    },
+    update: {
+      name: input.name,
+      phone: input.phone,
+      updatedAt: now,
+    },
+  });
+  return mapCustomer(record);
 }

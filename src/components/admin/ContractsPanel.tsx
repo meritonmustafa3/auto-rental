@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { CarWithDisplay, Contract, Customer } from "@/lib/types";
@@ -112,23 +112,16 @@ export function ContractsPanel({
     };
   }, [cars, carId, pickupDate, pickupTime, returnDate, returnTime]);
 
-  useEffect(() => {
-    setPricePerDayTouched(false);
-  }, [carId]);
-
-  useEffect(() => {
-    if (!pricePerDayTouched && preview !== null) {
-      setPricePerDayInput(String(preview.catalogPricePerDay));
-    }
-  }, [preview, pricePerDayTouched]);
+  const defaultPricePerDay = preview ? String(preview.catalogPricePerDay) : "";
+  const displayPricePerDay = pricePerDayTouched ? pricePerDayInput : defaultPricePerDay;
 
   const effectivePricePerDay = useMemo(() => {
-    const parsed = Number(pricePerDayInput);
-    if (pricePerDayInput !== "" && Number.isFinite(parsed) && parsed >= 0) {
+    const parsed = Number(displayPricePerDay);
+    if (displayPricePerDay !== "" && Number.isFinite(parsed) && parsed >= 0) {
       return parsed;
     }
     return preview?.catalogPricePerDay ?? null;
-  }, [pricePerDayInput, preview]);
+  }, [displayPricePerDay, preview]);
 
   const effectiveTotal = useMemo(() => {
     if (effectivePricePerDay === null || preview === null) return null;
@@ -334,7 +327,16 @@ export function ContractsPanel({
                 )}
               </div>
               <Field label="Car">
-                <select className={inputClass} required value={carId} onChange={(e) => setCarId(e.target.value)}>
+                <select
+                  className={inputClass}
+                  required
+                  value={carId}
+                  onChange={(e) => {
+                    setCarId(e.target.value);
+                    setPricePerDayTouched(false);
+                    setPricePerDayInput("");
+                  }}
+                >
                   <option value="">Select car</option>
                   {selectableCars.map((c) => (
                     <option key={c.id} value={c.id}>
@@ -382,7 +384,7 @@ export function ContractsPanel({
                     min="0"
                     step="1"
                     required
-                    value={pricePerDayInput}
+                    value={displayPricePerDay}
                     onChange={(e) => {
                       setPricePerDayTouched(true);
                       setPricePerDayInput(e.target.value);
